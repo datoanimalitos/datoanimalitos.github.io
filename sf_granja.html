@@ -34,17 +34,6 @@
             });
         });
     </script>
-
-    <!-- Firebase SDK -->
-    <script type="importmap">
-    {
-        "imports": {
-            "firebase-app": "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js",
-            "firebase-firestore": "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js",
-            "firebase-storage": "https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js"
-        }
-    }
-    </script>
     
     <style>
         * {
@@ -366,154 +355,6 @@
             color: #ffd700;
         }
 
-        /* OVERLAY PREMIUM */
-        .premium-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border-radius: 18px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            z-index: 10;
-            padding: 15px;
-            text-align: center;
-            gap: 12px;
-            background: rgba(0, 0, 0, 0.6);
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-            border: 1px solid rgba(255, 215, 0, 0.15);
-            transition: all 0.3s ease;
-        }
-
-        .premium-overlay.hidden {
-            display: none;
-        }
-
-        .premium-badge {
-            font-size: 2rem;
-            font-weight: 900;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            background: linear-gradient(45deg, #ffd700, #ffb800, #ffd700, #ffb800);
-            background-size: 300% 300%;
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            animation: shimmerGold 1.8s ease-in-out infinite;
-            text-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
-            line-height: 1.2;
-            filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.3));
-        }
-
-        .premium-badge i {
-            -webkit-text-fill-color: #ffd700;
-            color: #ffd700;
-            font-size: 1.6rem;
-            margin-right: 8px;
-        }
-
-        @keyframes shimmerGold {
-            0% { background-position: 0% 50%; text-shadow: 0 0 20px rgba(255, 215, 0, 0.2); }
-            50% { background-position: 100% 50%; text-shadow: 0 0 40px rgba(255, 215, 0, 0.6), 0 0 80px rgba(255, 215, 0, 0.3); }
-            100% { background-position: 0% 50%; text-shadow: 0 0 20px rgba(255, 215, 0, 0.2); }
-        }
-
-        .premium-message {
-            color: rgba(255, 255, 255, 0.95);
-            font-size: 1rem;
-            max-width: 320px;
-            margin: 2px 0;
-            line-height: 1.5;
-            text-shadow: 0 2px 15px rgba(0, 0, 0, 0.8);
-            font-weight: 500;
-        }
-
-        .premium-message strong {
-            color: #ffd700;
-            font-size: 1.1rem;
-        }
-
-        .action-buttons-group {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            margin-top: 5px;
-        }
-
-        .btn-whatsapp-overlay {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: #25D366;
-            color: white;
-            padding: 10px 20px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.85rem;
-            transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 4px 25px rgba(37, 211, 102, 0.3);
-        }
-
-        .btn-whatsapp-overlay:hover {
-            transform: scale(1.05);
-        }
-
-        .btn-whatsapp-overlay i {
-            font-size: 1.1rem;
-        }
-
-        .locked-grid {
-            filter: blur(10px) brightness(0.7);
-            opacity: 0.4;
-            pointer-events: none;
-            transition: all 0.5s ease;
-            transform: scale(0.98);
-        }
-
-        .locked-grid-desbloqueado {
-            filter: blur(0px) brightness(1);
-            opacity: 1;
-            pointer-events: auto;
-            transform: scale(1);
-            transition: all 0.8s ease;
-        }
-
-        .unlock-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: linear-gradient(135deg, #ffd700 0%, #d4af37 100%);
-            color: #09130e;
-            padding: 12px 28px;
-            border-radius: 50px;
-            border: none;
-            font-weight: 800;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 25px rgba(255, 215, 0, 0.4), 0 0 60px rgba(255, 215, 0, 0.1);
-            animation: pulseBtn 2s ease-in-out infinite;
-        }
-
-        .unlock-btn:hover {
-            transform: scale(1.05);
-        }
-
-        @keyframes pulseBtn {
-            0%,
-            100% { box-shadow: 0 4px 25px rgba(255, 215, 0, 0.4); }
-            50% { box-shadow: 0 4px 40px rgba(255, 215, 0, 0.7), 0 0 60px rgba(255, 215, 0, 0.2); }
-        }
-
         /* TABLA FORENSE */
         .tabla-forense {
             width: 100%;
@@ -609,91 +450,25 @@
             margin-top: 4px;
         }
 
-        .modal-login {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.85);
-            backdrop-filter: blur(8px);
-            z-index: 2000;
-            align-items: center;
-            justify-content: center;
-            padding: 15px;
-        }
-
-        .modal-login.show {
-            display: flex;
-        }
-
-        .modal-content {
-            background: #1a1a2e;
-            border: 1px solid rgba(255, 215, 0, 0.3);
-            border-radius: 24px;
-            padding: 25px;
-            width: 100%;
-            max-width: 400px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
-            position: relative;
-            text-align: center;
-        }
-
-        .close-modal {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            background: transparent;
-            border: none;
-            color: #a3b8cc;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        .modal-content h4 {
-            color: #ffd700;
-            font-size: 1.4rem;
-            margin-bottom: 15px;
-        }
-
-        .modal-content input {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            border-radius: 10px;
-            border: 1px solid rgba(255, 215, 0, 0.2);
-            background: #0d0d18;
-            color: #fff;
-            font-size: 1rem;
-            text-align: center;
-            outline: none;
-        }
-
-        .modal-content button.btn-ingresar {
-            width: 100%;
-            padding: 12px;
-            border-radius: 50px;
-            border: none;
-            background: linear-gradient(135deg, #ffd700 0%, #d4af37 100%);
-            color: #09130e;
-            font-weight: 800;
-            font-size: 1rem;
-            cursor: pointer;
-        }
-
-        .numeros-grid-3 {
+        .numeros-grid,
+        .numeros-grid-3,
+        .numeros-grid-4,
+        .numeros-grid-5 {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
             gap: 12px;
-            transition: all 0.3s;
+            transition: all 0.3s ease;
+            justify-content: center;
+            align-items: stretch;
         }
 
         .numeros-grid-5 {
-            display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-            transition: all 0.3s;
+        }
+        .numeros-grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .numeros-grid-4 {
+            grid-template-columns: repeat(4, 1fr);
         }
 
         .numero-card {
@@ -703,6 +478,10 @@
             box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
             position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
         }
 
         .numero-card:active {
@@ -714,6 +493,7 @@
             font-weight: 900;
             margin-bottom: 2px;
             text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+            transition: font-size 0.3s ease;
         }
 
         .numero-card img {
@@ -722,6 +502,7 @@
             object-fit: contain;
             margin: 4px auto;
             filter: drop-shadow(0px 3px 5px rgba(0, 0, 0, 0.3));
+            transition: width 0.3s ease, height 0.3s ease;
         }
 
         .numero-card .animal {
@@ -729,6 +510,7 @@
             margin-top: 4px;
             text-transform: capitalize;
             font-weight: 700;
+            transition: font-size 0.3s ease;
         }
 
         /* GSM */
@@ -874,6 +656,8 @@
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 12px;
+            transition: all 0.3s ease;
+            justify-content: center;
         }
 
         .gsm-tarjeta-secuencia {
@@ -904,6 +688,7 @@
             padding: 4px;
             border: 1px solid rgba(255, 215, 0, 0.1);
             margin-bottom: 4px;
+            transition: width 0.3s ease, height 0.3s ease;
         }
         .gsm-tarjeta-secuencia .gsm-info-sec {
             display: flex;
@@ -914,6 +699,7 @@
             font-weight: 700;
             font-size: 1.1rem;
             color: #ffd700;
+            transition: font-size 0.3s ease;
         }
         .gsm-tarjeta-secuencia .gsm-info-sec .gsm-nom {
             font-size: 0.75rem;
@@ -924,6 +710,7 @@
             display: inline-block;
             width: fit-content;
             margin-top: 2px;
+            transition: font-size 0.3s ease;
         }
 
         .gsm-instrucciones {
@@ -1051,8 +838,8 @@
         @media (min-width: 700px) {
             .numeros-grid-5 { grid-template-columns: repeat(5, 1fr); }
             .numeros-grid-3 { grid-template-columns: repeat(3, 1fr); }
+            .numeros-grid-4 { grid-template-columns: repeat(4, 1fr); }
             .cabecera h1 { font-size: 3rem; }
-            .premium-badge { font-size: 2.2rem; }
             .prediccion-grid { grid-template-columns: repeat(3, 1fr); }
             .gsm-grid-tarjetas { grid-template-columns: repeat(4, 1fr); }
         }
@@ -1060,6 +847,7 @@
         @media (max-width: 600px) {
             .numeros-grid-5 { grid-template-columns: repeat(3, 1fr); }
             .numeros-grid-3 { grid-template-columns: repeat(3, 1fr); }
+            .numeros-grid-4 { grid-template-columns: repeat(2, 1fr); }
             .prediccion-grid { grid-template-columns: repeat(3, 1fr); }
             .prediccion-item .numero { font-size: 1.5rem; }
             .tabla-forense { font-size: 0.7rem; }
@@ -1084,7 +872,7 @@
 </head>
 
 <body>
-    <div class="tarjeta">
+        <div class="tarjeta">
         <div class="cabecera">
             <div class="menu-container">
                 <button class="menu-button" id="menuButton">
@@ -1160,32 +948,14 @@
                 </div>
             </div>
 
-            <!-- 2. SUPER FIJOS -->
+            <!-- 2. SUPER FIJOS (DESBLOQUEADO) -->
             <div class="tarjeta-superfijos tarjeta-dato">
-                <h3><i class="bi bi-star-fill"></i> Super Fijos Premium</h3>
-
-                <div class="premium-overlay" id="overlaySuperFijos">
-                    <div class="premium-badge">
-                        <i class="bi bi-crown-fill"></i> 3 SUPER FIJOS
-                    </div>
-                    <p class="premium-message">
-                        <strong>🔒 Contenido Exclusivo</strong><br>
-                        Accede a los 3 Super Fijos ingresando tu clave: o solicita una clave presionando el botón de WhatsApp.
-                    </p>
-                    <div class="action-buttons-group">
-                        <button class="unlock-btn" onclick="abrirModalLogin()">
-                            <i class="bi bi-unlock-fill"></i> Desbloquear
-                        </button>
-                        <a href="https://wa.me/584248671967?text=Hola%20Dr.Animalitos%2C%20quiero%20solicitar%20mi%20clave%20para%20los%20Super%20Fijos%20Premium%20de%20Granja%20Millonaria" 
-                           class="btn-whatsapp-overlay" 
-                           target="_blank" 
-                           rel="noopener noreferrer">
-                            <i class="bi bi-whatsapp"></i> WhatsApp
-                        </a>
-                    </div>
+                <h3><i class="bi bi-star-fill"></i> Super Fijos</h3>
+                <div style="text-align: center; color: #ff9999; font-size: 0.8rem; margin-bottom: 12px;">
+                    <i class="bi bi-unlock-fill"></i> Contenido Desbloqueado - Gratis para todos
                 </div>
 
-                <div id="resultado-contenido" class="premium-container" style="min-height: 150px;">
+                <div id="resultado-contenido" style="min-height: 150px;">
                     <div class="no-data">Cargando...</div>
                 </div>
             </div>
@@ -1226,10 +996,10 @@
 
                     <div class="gsm-instrucciones">
                         <h4><i class="bi bi-question-circle-fill"></i> ¿Cómo usar esta herramienta?</h4>
-                        <p><i class="bi bi-1-circle-fill"></i> Ingresa un número del 1 al 38 en el buscador.</p>
-                        <p><i class="bi bi-2-circle-fill"></i> La herramienta analiza los últimos 3 días de resultados de Granja Millonaria.</p>
-                        <p><i class="bi bi-3-circle-fill"></i> Busca la primera aparición del número (empezando por el día más reciente) y toma los 4 números siguientes, sin repetir.</p>
-                        <p><i class="bi bi-4-circle-fill"></i> El número consultado y los repetidos se descartan automáticamente de la secuencia.</p>
+                        <p><i class="bi bi-1-circle-fill"></i> Las Secuencias Generadas son dinamicas, cambian segun los resultados que genera todos los dias la operadora.</p>
+                        <p><i class="bi bi-2-circle-fill"></i> Ingresa un número del 1 al 38 en el buscador.</p>
+                        <p><i class="bi bi-3-circle-fill"></i> La herramienta analiza los últimos 3 días de resultados de Granja Millonaria.</p>
+                        <p><i class="bi bi-4-circle-fill"></i> Al ingresar el número, la herramienta busca en la base de datos los ultimos 3 meses de resultados analisando, patrones, secuencias y comportamientos de sus ciclos.</p>
                     </div>
                 </div>
             </div>
@@ -1277,19 +1047,9 @@
         <span>WhatsApp</span>
     </a>
 
-    <div class="modal-login" id="modalLogin">
-        <div class="modal-content">
-            <button class="close-modal" onclick="cerrarModalLogin()">&times;</button>
-            <h4><i class="bi bi-shield-lock-fill"></i> Acceso Premium</h4>
-            <p style="color: #a3b8cc; font-size: 0.9rem; margin-bottom: 15px;">Ingresa tu código de suscripción para desbloquear los Super Fijos:</p>
-            <input type="password" id="claveAcceso" placeholder="Ingresa tu clave aquí" autocomplete="off">
-            <button class="btn-ingresar" id="btnIngresar" onclick="autenticarUsuario()">Validar Clave</button>
-        </div>
-    </div>
-
     <div style="padding: 15px; font-size: 0.8rem; color: #a0aec0; text-align: center;">
-        <p>Nuestros <strong>Super Fijos Premium</strong> y <strong>Generador GSM</strong> se generan mediante un algoritmo avanzado que evalúa secuencias y tendencias en Granja Millonaria.</p>
-        <p style="margin-top: 5px; color: #4caf50;"><i class="bi bi-unlock-fill"></i> <strong>Análisis Forense Premium</strong> disponible gratis para todos.</p>
+        <p>Nuestros <strong>Super Fijos</strong> y <strong>Generador GSM</strong> se generan mediante un algoritmo avanzado que evalúa secuencias y tendencias en Granja Millonaria.</p>
+        <p style="margin-top: 5px; color: #4caf50;"><i class="bi bi-unlock-fill"></i> <strong>Cortesía, Super Fijos, GSM y Análisis Forense</strong> disponibles gratis para todos.</p>
     </div>
 
     <footer class="footer">
@@ -1303,30 +1063,11 @@
             <a href="https://www.google.com/intl/es-419/gmail/about/" target="_blank" rel="noopener noreferrer">alexandermata834@gmail.com</a>
         </div>
     </footer>
-
-    <script type="module">
+            <script type="module">
         // ============================================================
-        // 🔥 FIREBASE
+        // SIN FIREBASE - SIN BLOQUEO PREMIUM
         // ============================================================
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-        import { getFirestore, collection, query, where, getDocs } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
-        import { getStorage } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-storage.js";
 
-        const firebaseConfig = {
-            apiKey: "AIzaSyBVx1XqO0HOOrgT6CIV5JJ4NujwGx2iZS4",
-            authDomain: "dato-animalitos.firebaseapp.com",
-            projectId: "dato-animalitos",
-            storageBucket: "dato-animalitos.firebasestorage.app",
-            messagingSenderId: "759403364736",
-            appId: "1:759403364736:web:c686aea85758245a7f4165"
-        };
-
-        const app = initializeApp(firebaseConfig);
-        const db = getFirestore(app);
-        const storage = getStorage(app);
-
-        let usuarioAutenticado = false;
-        const STORAGE_KEY = 'granja_premium_unlocked';
         const JSON_URL = 'data/granja.json';
 
         // ============================================================
@@ -1358,6 +1099,87 @@
             }
             return shuffled;
         }
+
+        // ✅ Ajuste dinámico de grid (igual que sf_loto)
+        function ajustarGridDinamico(contenedor, totalItems, tipo = 'default') {
+            if (!contenedor || totalItems === 0) return;
+
+            const grid = contenedor.querySelector('[class*="numeros-grid"]') ||
+                         contenedor.querySelector('.gsm-grid-tarjetas') ||
+                         contenedor;
+
+            if (!grid) return;
+
+            const esMovil = window.innerWidth < 700;
+            let columnas;
+
+            if (esMovil) {
+                if (totalItems === 1) columnas = 1;
+                else if (totalItems === 2) columnas = 2;
+                else if (totalItems === 3) columnas = 3;
+                else if (totalItems === 4) columnas = 2;
+                else if (totalItems === 5) columnas = 3;
+                else if (totalItems === 6) columnas = 3;
+                else columnas = 3;
+            } else {
+                if (totalItems === 1) columnas = 1;
+                else if (totalItems === 2) columnas = 2;
+                else if (totalItems === 3) columnas = 3;
+                else if (totalItems === 4) columnas = 4;
+                else if (totalItems === 5) columnas = 5;
+                else if (totalItems === 6) columnas = 3;
+                else columnas = 4;
+            }
+
+            grid.style.gridTemplateColumns = `repeat(${columnas}, 1fr)`;
+
+            let tamañoImagen, tamañoNumero, tamañoAnimal;
+
+            if (esMovil) {
+                if (columnas === 1) {
+                    tamañoImagen = '120px'; tamañoNumero = '2.8rem'; tamañoAnimal = '1.2rem';
+                } else if (columnas === 2) {
+                    tamañoImagen = '95px'; tamañoNumero = '2.2rem'; tamañoAnimal = '1.05rem';
+                } else {
+                    tamañoImagen = '75px'; tamañoNumero = '1.8rem'; tamañoAnimal = '0.95rem';
+                }
+            } else {
+                if (columnas === 5) {
+                    tamañoImagen = '75px'; tamañoNumero = '1.9rem'; tamañoAnimal = '0.95rem';
+                } else if (columnas === 4) {
+                    tamañoImagen = '85px'; tamañoNumero = '2.1rem'; tamañoAnimal = '1rem';
+                } else if (columnas === 3) {
+                    tamañoImagen = '100px'; tamañoNumero = '2.3rem'; tamañoAnimal = '1.05rem';
+                } else {
+                    tamañoImagen = '120px'; tamañoNumero = '2.5rem'; tamañoAnimal = '1.1rem';
+                }
+            }
+
+            const tarjetas = grid.querySelectorAll('.numero-card, .gsm-tarjeta-secuencia');
+            tarjetas.forEach(tarjeta => {
+                const img = tarjeta.querySelector('img');
+                const numero = tarjeta.querySelector('.numero, .gsm-num');
+                const animal = tarjeta.querySelector('.animal, .gsm-nom');
+                if (img) { img.style.width = tamañoImagen; img.style.height = tamañoImagen; }
+                if (numero) { numero.style.fontSize = tamañoNumero; }
+                if (animal) { animal.style.fontSize = tamañoAnimal; }
+            });
+
+            grid.style.gap = columnas >= 4 ? '10px' : '12px';
+        }
+
+        let resizeTimeout;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(() => {
+                ['cortesia-contenido', 'resultado-contenido', 'gsmGridSecuencias'].forEach(id => {
+                    const contenedor = document.getElementById(id);
+                    if (!contenedor) return;
+                    const tarjetas = contenedor.querySelectorAll('.numero-card, .gsm-tarjeta-secuencia');
+                    if (tarjetas.length > 0) ajustarGridDinamico(contenedor, tarjetas.length);
+                });
+            }, 200);
+        });
 
         function garantizarUnicos(lista, maxNum) {
             const claveDe = (item) => String(item.numero);
@@ -1413,108 +1235,6 @@
             }
 
             return resultado;
-        }
-
-        // ============================================================
-        // 🔐 AUTENTICACIÓN
-        // ============================================================
-        window.abrirModalLogin = function() {
-            document.getElementById('modalLogin').classList.add('show');
-            document.getElementById('claveAcceso').value = '';
-            document.getElementById('claveAcceso').focus();
-        };
-
-        window.cerrarModalLogin = function() {
-            document.getElementById('modalLogin').classList.remove('show');
-        };
-
-        async function validarCodigo(codigo) {
-            if (!codigo) return false;
-            const hoyStr = new Date().toISOString().split('T')[0];
-            try {
-                const q = query(
-                    collection(db, "clientes"),
-                    where("codigo", "==", codigo),
-                    where("activo", "==", true)
-                );
-                const querySnapshot = await getDocs(q);
-                let esValido = false;
-                querySnapshot.forEach(docSnap => {
-                    const data = docSnap.data();
-                    if (data.fecha_egreso && data.fecha_egreso >= hoyStr) {
-                        esValido = true;
-                    }
-                });
-                return esValido;
-            } catch (e) {
-                console.error("Error al consultar Firebase:", e);
-                return false;
-            }
-        }
-
-        window.autenticarUsuario = async function() {
-            const claveInput = document.getElementById('claveAcceso');
-            const btnIngresar = document.getElementById('btnIngresar');
-            const clave = claveInput.value.trim();
-
-            if (clave === '') {
-                alert('Por favor, ingresa una clave válida.');
-                return;
-            }
-
-            btnIngresar.innerText = 'Verificando...';
-            btnIngresar.disabled = true;
-
-            try {
-                const esValido = await validarCodigo(clave);
-                
-                if (esValido) {
-                    usuarioAutenticado = true;
-                    desbloquearPremium();
-                    cerrarModalLogin();
-                    localStorage.setItem(STORAGE_KEY, 'true');
-                    localStorage.setItem('granja_premium_token', clave);
-                    alert('✅ Acceso Premium concedido');
-                } else {
-                    alert('❌ Código inválido o expirado. Comunícate por WhatsApp para renovar tu suscripción.');
-                }
-            } catch (error) {
-                console.error('Error al verificar:', error);
-                alert('⚠️ Error de conexión. Inténtalo de nuevo.');
-            } finally {
-                btnIngresar.innerText = 'Validar Clave';
-                btnIngresar.disabled = false;
-            }
-        };
-
-        function desbloquearPremium() {
-            usuarioAutenticado = true;
-            const overlaySuperFijos = document.getElementById('overlaySuperFijos');
-            if (overlaySuperFijos) overlaySuperFijos.classList.add('hidden');
-            const resultadoContenedor = document.getElementById('resultado-contenido');
-            if (resultadoContenedor) {
-                const grid = resultadoContenedor.querySelector('.numeros-grid-3');
-                if (grid) {
-                    grid.classList.remove('locked-grid');
-                    grid.classList.add('locked-grid-desbloqueado');
-                }
-                resultadoContenedor.classList.remove('locked-grid');
-            }
-        }
-
-        async function verificarSesionPrevia() {
-            const tokenGuardado = localStorage.getItem('granja_premium_token');
-            if (tokenGuardado) {
-                const esValido = await validarCodigo(tokenGuardado);
-                if (esValido) {
-                    usuarioAutenticado = true;
-                    desbloquearPremium();
-                } else {
-                    localStorage.removeItem('granja_premium_token');
-                    localStorage.removeItem(STORAGE_KEY);
-                    usuarioAutenticado = false;
-                }
-            }
         }
 
         // ============================================================
@@ -1774,7 +1494,7 @@
         };
 
         // ============================================================
-        // 🎁 CORTESÍA
+        // 🎁 CORTESÍA (repeticiones + incrementos, rango 1-38)
         // ============================================================
         let cortesiaEstatica = null;
 
@@ -1783,54 +1503,53 @@
                 return mezclarArray([...cortesiaEstatica]);
             }
 
-            const diaMasReciente = todos.slice(20, 30);
-            const primerNumero = diaMasReciente[0];
-            
-            let numBase = primerNumero.numero;
-            let val1 = numBase + 1;
-            let val2 = numBase + 2;
-            if (val1 > 38) val1 = val1 - 38;
-            if (val2 > 38) val2 = val2 - 38;
-            const incremento1 = { numero: val1, esGratis: true };
-            const incremento2 = { numero: val2, esGratis: true };
+            const seleccionados = [];
+            const clavesUsadas = new Set();
 
-            let superFijosParaCortesia = [];
-            if (superFijos && superFijos.length >= 3) {
-                superFijosParaCortesia = superFijos.slice(0, 3).map(item => ({
-                    ...item,
-                    esPremium: true,
-                    esGratis: false
-                }));
-            } else {
-                const aleatorios = obtener4Aleatorios(todos).slice(0, 3);
-                superFijosParaCortesia = aleatorios.map(item => ({
-                    ...item,
-                    esPremium: true,
-                    esGratis: false
-                }));
+            // 1) Tomar 2 números de Super Fijos como "calientes"
+            if (superFijos && superFijos.length >= 2) {
+                superFijos.slice(0, 2).forEach(item => {
+                    const clave = String(item.numero);
+                    if (!clavesUsadas.has(clave)) {
+                        clavesUsadas.add(clave);
+                        seleccionados.push({ numero: item.numero, esPremium: true, esGratis: false });
+                    }
+                });
             }
 
-            const todosLosNumeros = garantizarUnicos(
-                [...superFijosParaCortesia, incremento1, incremento2],
-                38
-            );
+            // 2) Incrementos sobre el día más reciente (últimos 10)
+            const diaMasReciente = todos.slice(20, 30);
+            if (diaMasReciente.length > 0) {
+                const base = diaMasReciente[0].numero;
+                [base + 1, base + 2, base + 3].forEach(n => {
+                    let val = n > 38 ? n - 38 : n;
+                    if (val < 1) val = 1;
+                    const clave = String(val);
+                    if (!clavesUsadas.has(clave)) {
+                        clavesUsadas.add(clave);
+                        seleccionados.push({ numero: val, esPremium: false, esGratis: true });
+                    }
+                });
+            }
 
-            cortesiaEstatica = todosLosNumeros;
-            return mezclarArray([...todosLosNumeros]);
+            // 3) Rellenar con aleatorios únicos hasta 5
+            const copia = [...todos];
+            while (seleccionados.length < 5 && copia.length > 0) {
+                const idx = Math.floor(Math.random() * copia.length);
+                const item = copia.splice(idx, 1)[0];
+                const clave = String(item.numero);
+                if (!clavesUsadas.has(clave)) {
+                    clavesUsadas.add(clave);
+                    seleccionados.push({ numero: item.numero, esPremium: false, esGratis: true });
+                }
+            }
+
+            cortesiaEstatica = seleccionados;
+            return mezclarArray([...seleccionados]);
         }
 
         function reiniciarCortesia() {
             cortesiaEstatica = null;
-        }
-
-        function obtener4Aleatorios(todos) {
-            const copia = [...todos];
-            const seleccionados = [];
-            while (seleccionados.length < 4 && copia.length > 0) {
-                const indexRandom = Math.floor(Math.random() * copia.length);
-                seleccionados.push(copia.splice(indexRandom, 1)[0]);
-            }
-            return seleccionados;
         }
 
         function mostrarCortesia(items) {
@@ -1860,6 +1579,9 @@
             });
             html += '</div>';
             contenedor.innerHTML = html;
+
+            // ✅ Ajuste dinámico
+            ajustarGridDinamico(contenedor, shuffled.length);
         }
 
         // ============================================================
@@ -1974,14 +1696,6 @@
 
             const itemsMezclados = mezclarArray([...items]);
 
-            let claseGrid = 'numeros-grid-3';
-            let claseContainer = 'premium-container';
-
-            if (!usuarioAutenticado) {
-                claseGrid += ' locked-grid';
-                claseContainer += ' locked-grid';
-            }
-
             let infoHTML = '';
             if (infoAdicional && infoAdicional.encontrado) {
                 const posicionMostrar = infoAdicional.posicionOrigen + 1;
@@ -1995,14 +1709,13 @@
             }
 
             let html = infoHTML;
-            html += `<div class="${claseGrid}">`;
+            html += `<div class="numeros-grid-4">`;
 
             itemsMezclados.forEach((r, index) => {
                 const numDisplay = String(r.numero).padStart(2, '0');
                 const nombreAnimal = animales[r.numero] || 'desconocido';
                 const rutaImagen = obtenerRutaImagen(r.numero);
-
-                const badges = ['🔥', '⭐', '🎁'];
+                const badges = ['🔥', '⭐', '🎁', '💎'];
 
                 html += `
                     <div class="numero-card" style="position: relative;">
@@ -2018,13 +1731,14 @@
             });
 
             html += '</div>';
-
-            contenedor.className = claseContainer;
             contenedor.innerHTML = html;
+
+            // ✅ Ajuste dinámico
+            ajustarGridDinamico(contenedor, itemsMezclados.length);
         }
 
         // ============================================================
-        // 🤖 GSM - GENERADOR DE SECUENCIAS (consulta granja.json)
+        // 🤖 GSM - GENERADOR DE SECUENCIAS
         // ============================================================
         let gsmDatosGranja = null;
 
@@ -2051,18 +1765,6 @@
             }
         }
 
-        /**
-         * Busca el número en los días respetando el orden:
-         * Día más reciente (idx 2) → Día intermedio (idx 1) → Día más antiguo (idx 0).
-         * 
-         * Reglas:
-         * - Se toma el número consultado y se recorren los siguientes.
-         * - Se eliminan duplicados: si un número ya está en la secuencia (incluyendo el
-         *   número consultado), se descarta y se pasa al siguiente.
-         * - Si no se juntan 4 números en ese día, se completa con el INICIO del día
-         *   inmediatamente MÁS RECIENTE (índice + 1), aplicando el mismo filtro.
-         * - Si aún no se juntan 4 → se descarta esa aparición y se busca en otro día.
-         */
         function gsmBuscarSiguientes(numeroBuscado) {
             if (!gsmDatosGranja || gsmDatosGranja.length === 0) {
                 return { encontrado: false, siguientes: [] };
@@ -2079,10 +1781,8 @@
                     if (Number(dia[i]) === numBuscado) {
                         const secuencia = [];
                         const usados = new Set();
-                        // ✅ Excluir el número consultado de la secuencia
                         usados.add(numBuscado);
 
-                        // 1. Tomar los siguientes del mismo día (sin repetir)
                         for (let k = i + 1; k < dia.length && secuencia.length < 4; k++) {
                             const val = Number(dia[k]);
                             if (!usados.has(val)) {
@@ -2091,7 +1791,6 @@
                             }
                         }
 
-                        // 2. Si faltan, completar con el INICIO del día inmediatamente MÁS RECIENTE
                         if (secuencia.length < 4 && diaIdx + 1 < gsmDatosGranja.length) {
                             const diaSiguiente = gsmDatosGranja[diaIdx + 1];
                             if (Array.isArray(diaSiguiente)) {
@@ -2105,7 +1804,6 @@
                             }
                         }
 
-                        // 3. Verificar que tenemos los 4 números
                         if (secuencia.length >= 4) {
                             return {
                                 encontrado: true,
@@ -2115,8 +1813,6 @@
                                 tipo: (i + 4 < dia.length) ? 'siguientes' : 'completado'
                             };
                         }
-
-                        // Si no se pudieron juntar 4 → descartar y seguir buscando
                     }
                 }
             }
@@ -2150,6 +1846,10 @@
                 `;
             });
             grid.innerHTML = html;
+
+            // ✅ Ajuste dinámico
+            const tarjetas = grid.querySelectorAll('.gsm-tarjeta-secuencia');
+            if (tarjetas.length > 0) ajustarGridDinamico(grid.closest('.gsm-secuencias') || grid, tarjetas.length);
         }
 
         function gsmConsultarNumero() {
@@ -2291,8 +1991,6 @@
                 mostrarCortesia(cortesiaResultados);
 
                 cargarDatosForense();
-
-                await verificarSesionPrevia();
 
             } catch (error) {
                 console.error('Error:', error);
