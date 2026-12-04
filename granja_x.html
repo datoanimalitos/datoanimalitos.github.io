@@ -1468,11 +1468,27 @@
         }
 
         /**
+         * Tabla de espejos explícita (38/19, 37/1, 36/2, ..., 20/18).
+         * Reflexión respecto a 19 con el par especial 38↔19.
+         * Pares completos: {1,37}, {2,36}, ..., {18,20}, {19,38}.
+         *
+         *   - 38 → 19  (caso especial de la tabla)
+         *   - 19 → 38  (inverso coherente del par 38↔19)
+         *   - n  → 38 - n  para n ∈ [1, 37]  (1↔37, 2↔36, ..., 18↔20)
+         *   - fuera de rango → null
+         */
+        function espejoDe(n) {
+            if (n === 38) return 19;               // caso especial de la tabla
+            if (n === 19) return 38;               // inverso coherente del par 38↔19
+            if (n >= 1 && n <= 37) return 38 - n;  // reflexión normal
+            return null;                           // fuera de rango
+        }
+
+        /**
          * Calcula los "más calientes":
          *   1. Repeticiones entre N2 y N3.
-         *   2. Para cada repetición, agrega el número y su espejo.
-         *   3. Espejo adaptado a rango 1-38: 39 - n  (1↔38, 2↔37, ..., 19↔20).
-         *   4. Blindado contra duplicados.
+         *   2. Para cada repetición, agrega el número y su espejo según tabla.
+         *   3. Blindado contra duplicados.
          */
         function calcularCortesia(todos) {
             const diaMasAntiguo = todos.slice(0, 10);   // N3 (pos 0-9)
@@ -1500,10 +1516,9 @@
                 // Agregamos el número original que se repite
                 agregarNumero(rep.numero, rep.casilla);
 
-                // Calculamos y agregamos su espejo (rango 1-38 → 39 - n)
-                const espejo = 39 - rep.numero;
-                // Salvaguarda: si por alguna razón el espejo sale fuera de [1,38], se omite
-                if (espejo >= 1 && espejo <= 38) {
+                // Calculamos y agregamos su espejo según la tabla 38/19, 37/1, ...
+                const espejo = espejoDe(rep.numero);
+                if (espejo !== null) {
                     agregarNumero(espejo, rep.casilla);
                 }
             });
