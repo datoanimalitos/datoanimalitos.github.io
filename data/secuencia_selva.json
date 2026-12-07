@@ -1,13 +1,6 @@
 {
   "resultados": [
     [
-      47,
-      83,
-      57,
-      13,
-      3
-    ],
-    [
       43,
       81,
       35,
@@ -20,9 +13,16 @@
       99,
       83,
       2
+    ],
+    [
+      66,
+      42,
+      1,
+      37,
+      41
     ]
   ],
-  "fecha_actualizacion": "2026-12-06T12:55:33.625Z",
+  "fecha_actualizacion": "2026-12-07T14:45:08.684Z",
   "metadata": {
     "origen": "selva.json",
     "numeros_por_secuencia": 5,
