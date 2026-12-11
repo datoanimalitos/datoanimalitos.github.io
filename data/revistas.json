@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "lastUpdate": "2026-12-09T21:23:19.119742-04:00",
-    "fechaCartelera": "2026-12-09",
+    "lastUpdate": "2026-12-11T00:17:06.002001-04:00",
+    "fechaCartelera": "2026-12-11",
     "totalHipodromos": 25
   },
   "hipodromos": [
@@ -13,17 +13,17 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "charles-town",
       "nombre": "Charles Town",
       "logo": "img/winner/hip2.webp",
       "revistas": {
-        "espanol": "pdfs/ct.pdf"
+        "espanol": "#"
       },
-      "activo": true,
-      "ultimaActualizacion": "2026-12-09"
+      "activo": false,
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "delaware-park",
@@ -33,7 +33,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "delta-downs",
@@ -43,17 +43,17 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "evangeline-downs",
       "nombre": "Evangeline Downs",
       "logo": "img/winner/hip5.webp",
       "revistas": {
-        "espanol": "pdfs/evd.pdf"
+        "espanol": "#"
       },
-      "activo": true,
-      "ultimaActualizacion": "2026-12-09"
+      "activo": false,
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "hawthorne-park",
@@ -63,7 +63,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "thistledown",
@@ -73,17 +73,17 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "mountaineer",
       "nombre": "Mountaineer",
       "logo": "img/winner/hip8.webp",
       "revistas": {
-        "espanol": "pdfs/mnr.pdf"
+        "espanol": "#"
       },
-      "activo": true,
-      "ultimaActualizacion": "2026-12-09"
+      "activo": false,
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "assiniboia",
@@ -93,7 +93,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "belmont-park",
@@ -103,7 +103,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "gulfstream-park",
@@ -113,17 +113,17 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "parx-racing",
       "nombre": "Parx Racing",
       "logo": "img/winner/hip12.webp",
       "revistas": {
-        "espanol": "pdfs/prx.pdf"
+        "espanol": "#"
       },
-      "activo": true,
-      "ultimaActualizacion": "2026-12-09"
+      "activo": false,
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "santa-anita",
@@ -133,7 +133,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "indiana-grand",
@@ -143,7 +143,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "penn-national",
@@ -153,7 +153,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "churchill-downs",
@@ -163,7 +163,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Laurel-Park",
@@ -173,7 +173,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Prairie-Meadows",
@@ -183,7 +183,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Woodbine-T-bred",
@@ -193,7 +193,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Emerald-Downs",
@@ -203,7 +203,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Los-Alamitos-QH",
@@ -213,7 +213,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Monmouth-Park",
@@ -223,7 +223,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Saratoga",
@@ -233,7 +233,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Finger-Lakes",
@@ -243,7 +243,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     },
     {
       "id": "Canterbury",
@@ -253,7 +253,7 @@
         "espanol": "#"
       },
       "activo": false,
-      "ultimaActualizacion": "2026-12-09"
+      "ultimaActualizacion": "2026-12-11"
     }
   ]
 }
