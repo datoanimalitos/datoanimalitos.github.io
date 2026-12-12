@@ -1,13 +1,6 @@
 {
   "resultados": [
     [
-      34,
-      20,
-      7,
-      32,
-      17
-    ],
-    [
       7,
       32,
       0,
@@ -20,9 +13,16 @@
       34,
       0,
       30
+    ],
+    [
+      0,
+      15,
+      33,
+      24,
+      2
     ]
   ],
-  "fecha_actualizacion": "2026-12-11T20:30:38.507Z",
+  "fecha_actualizacion": "2026-12-12T19:19:39.534Z",
   "metadata": {
     "origen": "granjita.json",
     "numeros_por_secuencia": 5,
