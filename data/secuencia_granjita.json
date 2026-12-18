@@ -8,21 +8,21 @@
       14
     ],
     [
-      34,
-      19,
-      6,
-      10,
-      14
-    ],
-    [
       21,
       36,
       7,
       32,
       30
+    ],
+    [
+      35,
+      36,
+      26,
+      9,
+      8
     ]
   ],
-  "fecha_actualizacion": "2026-12-17T10:48:07.583Z",
+  "fecha_actualizacion": "2026-12-18T10:21:09.267Z",
   "metadata": {
     "origen": "granjita.json",
     "numeros_por_secuencia": 5,
